@@ -1,5 +1,5 @@
 export const profile = {
-  name: "あなたの名前",
+  name: "KTC",
   role: "Webエンジニアを目指す学生",
   introduction:
     "HTML、CSS、JavaScript、Reactを学びながら、使う人に伝わるWebサイトを制作しています。",
@@ -13,7 +13,7 @@ export const profile = {
   links: [
     {
       label: "GitHub",
-      href: "https://github.com/",
+      href: "https://github.com/ktc26a31e0003-cmd",
     },
   ],
 } as const;
