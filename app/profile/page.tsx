@@ -28,10 +28,6 @@ export default function ProfilePage() {
               <dt>目指していること</dt>
               <dd>{profile.role}</dd>
             </div>
-            <div>
-              <dt>活動地域</dt>
-              <dd>{profile.location}</dd>
-            </div>
           </dl>
         </section>
 
