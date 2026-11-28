@@ -1,8 +1,9 @@
 :root {
-  --color-background: #ffffff;
-  --color-text: #202020;
-  --color-muted: #666666;
-  --color-border: #dedede;
+  --color-background: #eff6ff;
+  --color-text: #172554;
+  --color-muted: #52658a;
+  --color-border: #bfdbfe;
+  --color-accent: #2563eb;
   --content-width: 52rem;
 }
 
@@ -38,12 +39,13 @@ svg {
 }
 
 a {
-  color: inherit;
+  color: var(--color-accent);
   text-decoration-thickness: 0.08em;
   text-underline-offset: 0.18em;
 }
 
 a:hover {
+  color: #1d4ed8;
   text-decoration-thickness: 0.12em;
 }
 
@@ -80,5 +82,5 @@ button:focus-visible {
 }
 
 ::selection {
-  background: #ececec;
+  background: #bfdbfe;
 }
